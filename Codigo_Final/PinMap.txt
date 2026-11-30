@@ -1,0 +1,27 @@
+PIN MAP FINAL - ESTACION METEOROLOGICA CON RIEGO AUTOMATIZADO
+
+PIN       COMPONENTE                         CONEXION EN EL MODULO
+
+A0        Sensor humedad de suelo (YL-69)    AO
+A1        Sensor nivel de agua               S
+A2        LDR                                AO / S
+A3        Boton riego manual                 pata 1 (pata 2 a GND)
+D2        Encoder CLK                        CLK
+D3        Encoder DT                         DT
+D4        Encoder SW (pulsador)              SW
+D5        Buzzer pasivo                      (+)
+D6        LED de alerta                      anodo con resistencia 220 ohm
+D7        DHT11                              DATA
+D8        Rele de la bomba                   IN
+          (version SIN BOMBA: LED que representa la bomba)
+D10       Luz extra                          LED o MOSFET
+D20 SDA   LCD 16x2 I2C                       SDA
+D21 SCL   LCD 16x2 I2C                       SCL
+D50 MISO  BMP280 por SPI                     SDO
+D51 MOSI  BMP280 por SPI                     SDA
+D52 SCK   BMP280 por SPI                     SCL
+D53 CS    BMP280 por SPI                     CSB
+
+Libres: A4, A5, D9, D11, D12, D13.
+
+

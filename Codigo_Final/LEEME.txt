@@ -1,0 +1,18 @@
+CODIGO FINAL - ESTACION METEOROLOGICA
+
+Estacion_Final/           Todo como deberia funcionar, con rele y bomba.
+Estacion_Final_SinBomba/  Igual, pero la bomba se simula: un LED en D8 hace de bomba
+                          y cada riego se informa por el monitor serie (9600 baudios).
+
+PinMap.txt / PinMap_Mega.png  Mapa de pines completo (LCD por I2C, BMP280 por SPI).
+
+LIBRERIAS (Herramientas > Administrar bibliotecas)
+- Adafruit LiquidCrystal pide la Adafruit MCP23017 Arduino Library como dependencia
+- Adafruit BMP280 Libraryde Adafruit  
+- DHT11 de Dhruba Saha
+- LiquidCrystal I2C de Frank de Brabander solo si se usa USAR_LCD_ADAFRUIT false
+
+LCD:
+Arriba de cada codigo:
+  #define USAR_LCD_ADAFRUIT true   -> libreria de Adafruit (modulos con chip MCP23008)
+  #define USAR_LCD_ADAFRUIT false  -> LiquidCrystal_I2C (modulos con chip PCF8574)
